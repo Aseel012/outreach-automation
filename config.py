@@ -14,6 +14,7 @@ SMTP_PORT = 587
 # --- Your resume ---
 RESUME_PATH = "resume.pdf"   # put your resume PDF in this same folder
 
+
 # --- Sending behavior ---
 DELAY_SECONDS = 5     # wait this long between each email (avoids spam flags)
 BCC_MYSELF = True      # get a copy of every email you send, for your records
