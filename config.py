@@ -7,6 +7,7 @@ EMAIL_ADDRESS = "your_email@gmail.com"
 EMAIL_PASSWORD = "your_app_password"   # NOT your normal password, see note below
 FROM_NAME = "Your Full Name"
 
+
 # Gmail SMTP settings (works for Gmail; see notes for Outlook)
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587
